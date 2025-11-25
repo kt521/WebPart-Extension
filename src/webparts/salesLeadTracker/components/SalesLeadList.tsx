@@ -7,7 +7,6 @@ import { WebPartContext } from "@microsoft/sp-webpart-base";
 
 
 
-// ✅ These imports are required to extend SPFI with list & item methods
 import "@pnp/sp/webs";
 import "@pnp/sp/lists";
 import "@pnp/sp/items";
