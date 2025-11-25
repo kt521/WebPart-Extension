@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "sales-lead-tracker-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/salesLeadTracker/SalesLeadTrackerWebPart.js",
+          "manifest": "./src/webparts/salesLeadTracker/SalesLeadTrackerWebPart.manifest.json"
+        }
+      ]
+    },
+    "lead-interaction-form-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/leadInteractionForm/LeadInteractionFormWebPart.js",
+          "manifest": "./src/webparts/leadInteractionForm/LeadInteractionFormWebPart.manifest.json"
+        }
+      ]
+    },
+    "lead-interactions-list-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/leadInteractionsList/LeadInteractionsListWebPart.js",
+          "manifest": "./src/webparts/leadInteractionsList/LeadInteractionsListWebPart.manifest.json"
+        }
+      ]
+    },
+    "new-sales-lead-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/newSalesLead/NewSalesLeadWebPart.js",
+          "manifest": "./src/webparts/newSalesLead/NewSalesLeadWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SalesLeadTrackerWebPartStrings": "lib/webparts/salesLeadTracker/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js",
+    "LeadInteractionFormWebPartStrings": "lib/webparts/leadInteractionForm/loc/{locale}.js",
+    "LeadInteractionsListWebPartStrings": "lib/webparts/leadInteractionsList/loc/{locale}.js",
+    "NewSalesLeadWebPartStrings": "lib/webparts/newSalesLead/loc/{locale}.js"
+  }
+}

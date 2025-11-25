@@ -1,0 +1,48 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "web-part-client-side-solution",
+    "id": "39d4fb81-f61e-426b-bc07-d37127ed653c",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "WebPart description"
+      },
+      "longDescription": {
+        "default": "WebPart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "web-part Feature",
+        "description": "The feature that activates elements of the web-part solution.",
+        "id": "e8006b79-0916-429d-985f-425518a8146d",
+        "version": "1.0.0.0"
+      }
+    ],
+
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.Read.All"
+      }
+    ]
+  },
+
+  "paths": {
+    "zippedPackage": "solution/web-part.sppkg"
+  }
+}
